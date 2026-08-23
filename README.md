@@ -1,2 +1,2 @@
-# url-shotner
+# Url Shortener
 Building URL Shortener
